@@ -3,7 +3,7 @@ export const SITE = {
   subtitle: "Tekromancy, Infrastructure & Code",
   description: "Deep dives into Linux internals, Kubernetes orchestration, AI/ML systems, distributed networking, and cybersecurity.",
   defaultLanguage: "en",
-  url: "https://tekromancy.com", // Production URL
+  url: "https://deepdives.tekromancy.com", // Production URL
   author: "Joshua Edward McLaughlin Cox",
   linkedin: "https://www.linkedin.com/in/coxjosh/",
   github: "https://github.com/Tekromancy/blog/",
