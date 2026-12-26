@@ -6,7 +6,7 @@ Disallow: /features/
 Disallow: /landing/
 Disallow: /theme/
 
-# Explicit permissions for major search engines
+# Search engines
 User-agent: Googlebot
 Allow: /
 
@@ -19,5 +19,30 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
+# AI assistants & answer engines (AEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 # Canonical Sitemaps
-Sitemap: https://tekromancy.com/sitemap-index.xml
+Sitemap: https://deepdives.tekromancy.com/sitemap-index.xml

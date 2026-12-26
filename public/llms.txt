@@ -1,0 +1,12 @@
+# Tekromancy Deep Dives
+
+> Long-form systems-engineering, Linux kernel, eBPF, networking, cryptography, and security deep dives at https://deepdives.tekromancy.com.
+
+## Primary Sources
+- Sitemap: https://deepdives.tekromancy.com/sitemap-index.xml
+- Repository: https://github.com/Tekromancy/deepdives
+- Posts directory: https://github.com/Tekromancy/deepdives/tree/main/src/content/blog
+
+## Related
+- Daily AI-assisted devlogs: https://joshuacox.github.io/devlogs/
+- Author blog (human-written): https://joshuacox.github.io/
