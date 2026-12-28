@@ -6,6 +6,7 @@ import { ClientRouter } from "astro:transitions";
 
 interface Props extends SEOProps {
 	lang?: string;
+	redirectUrl?: string;
 }
 
 const {
@@ -36,6 +37,7 @@ const {
 	jsonLd,
 	preloadImages = [],
 	preloadFonts = [],
+	redirectUrl,
 } = Astro.props;
 
 // Construct full URLs
@@ -132,6 +134,7 @@ const robotsContent = [
 		<meta name="description" content={description} />
 		<meta name="robots" content={robotsContent} />
 		<link rel="canonical" href={siteURL.href} />
+		{redirectUrl && <meta http-equiv="refresh" content={`0; url=${redirectUrl}`} />}
 
 		<!-- Open Graph / Facebook -->
 		<meta property="og:type" content={ogType} />

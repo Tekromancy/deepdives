@@ -60,7 +60,9 @@ const homeJsonLd = {
 <Layout
 	title={`${SITE.title} | ${SITE.subtitle}`}
 	description={SITE.description}
-	canonicalURL={SITE.url}
+	canonicalURL="https://tekromancy.com/blog/"
+	redirectUrl="https://tekromancy.com/blog/"
+	noindex={true}
 	jsonLd={homeJsonLd}
 	preloadImages={[sketchSvg.src]}
 >
