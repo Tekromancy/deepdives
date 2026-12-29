@@ -144,7 +144,9 @@ const tagJsonLd = {
 <Layout
 	title={`${currentMeta.title} | ${SITE.title}`}
 	description={currentMeta.desc}
-	canonicalURL={canonicalUrl}
+	canonicalURL={`https://tekromancy.com/tags/${tag}/`}
+	redirectUrl={`https://tekromancy.com/tags/${tag}/`}
+	noindex={true}
 	jsonLd={tagJsonLd}
 	noindex={true}
 >

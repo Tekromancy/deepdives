@@ -45,4 +45,4 @@ User-agent: Applebot-Extended
 Allow: /
 
 # Canonical Sitemaps
-Sitemap: https://deepdives.tekromancy.com/sitemap-index.xml
+Sitemap: https://tekromancy.com/sitemap-index.xml

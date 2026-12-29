@@ -78,6 +78,9 @@ const authorJsonLd = {
 <Layout
 	title={`${author.name} | Authors | Tekromancy`}
 	description={`Articles and field notes written by ${author.name} on Tekromancy.`}
+	canonicalURL={`https://tekromancy.com/author/${author.id}/`}
+	redirectUrl={`https://tekromancy.com/author/${author.id}/`}
+	noindex={true}
 	jsonLd={authorJsonLd}
 	ogImage={new URL(`/og/author/${author.id}.png`, import.meta.env.SITE || SITE.url).href}
 	ogType="profile"
