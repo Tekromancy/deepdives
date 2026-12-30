@@ -3,7 +3,6 @@ import { defineConfig } from "astro/config";
 import react from "@astrojs/react";
 import icon from "astro-icon";
 import mdx from "@astrojs/mdx";
-import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 import { SITE } from "./src/config/site.mjs";
 
@@ -15,37 +14,6 @@ export default defineConfig({
     react(),
     icon(),
     mdx(),
-    sitemap({
-      filter: (page) => {
-        const excluded = [
-          "/components",
-          "/example",
-          "/features",
-          "/landing",
-          "/theme",
-          "/tags",
-          "/author",
-        ];
-        return !excluded.some((pattern) => page.includes(pattern));
-      },
-      serialize: (item) => {
-        const url = item.url.replace(/\/$/, "");
-        if (url === SITE.url) {
-          item.priority = 1.0;
-          item.changefreq = "daily";
-        } else if (url === `${SITE.url}/blog` || url === `${SITE.url}/apps`) {
-          item.priority = 0.9;
-          item.changefreq = "daily";
-        } else if (url.includes("/blog/")) {
-          item.priority = 0.8;
-          item.changefreq = "monthly";
-        } else {
-          item.priority = 0.5;
-          item.changefreq = "monthly";
-        }
-        return item;
-      },
-    }),
   ],
   vite: {
     plugins: [tailwindcss()],
